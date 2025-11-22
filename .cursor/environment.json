@@ -1,7 +1,5 @@
 {
-  "build": {
-    "dockerfile": "Dockerfile",
-    "context": "."
-  },
+  "snapshot": "snapshot-20251122-f6f87f1d-2f1a-45ea-add9-bf0f310f164c",
+  "install": "npm ci",
   "terminals": []
 }
